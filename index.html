@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vani Women's World | Timeless Elegance</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+        A CELEBRATION OF INDIAN ELEGANCE
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+
+        <div class="nav-container">
+
+            <a href="#" class="logo">
+                <span>VANI</span>
+                <small>WOMEN'S WORLD</small>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#products">Shop</a>
+                <a href="#about">Our Story</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-image"></div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <p class="eyebrow">THE ART OF DRESSING BEAUTIFULLY</p>
+
+            <h1>
+                Elegance is<br>
+                <em>Timeless.</em>
+            </h1>
+
+            <p class="hero-description">
+                Discover beautiful styles that celebrate
+                tradition, grace and the modern woman.
+            </p>
+
+            <a href="#collections" class="primary-btn">
+                EXPLORE COLLECTIONS
+                <span>→</span>
+            </a>
+
+        </div>
+
+        <div class="hero-side-text">
+            VANI WOMEN'S WORLD — EST. PUNGANUR
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="intro-section" id="about">
+
+        <p class="section-label">A WORLD OF BEAUTY</p>
+
+        <h2>
+            Where tradition meets<br>
+            <em>contemporary style.</em>
+        </h2>
+
+        <p class="intro-description">
+            Every woman has her own story. Discover styles that
+            complement your personality, celebrate your individuality
+            and make every moment special.
+        </p>
+
+        <div class="gold-line"></div>
+
+    </section>
+
+
+    <!-- COLLECTIONS -->
+    <section class="collections-section" id="collections">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-label">CURATED FOR YOU</p>
+                <h2>Explore Our Collections</h2>
+            </div>
+
+            <p class="heading-side-text">
+                Find something beautiful<br>
+                for every occasion.
+            </p>
+
+        </div>
+
+
+        <div class="collection-grid">
+
+            <div class="collection-card" onclick="selectCategory('Sarees')">
+
+                <img
+                    src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=85"
+                    alt="Traditional Indian saree"
+                    onerror="this.src='https://placehold.co/700x900/f1e9df/713b45?text=Sarees'">
+
+                <div class="collection-overlay">
+                    <span>01 / COLLECTION</span>
+                    <h3>Sarees</h3>
+                    <p>Discover elegance →</p>
+                </div>
+
+            </div>
+
+
+            <div class="collection-card" onclick="selectCategory('Kurtis')">
+
+                <img
+                    src="https://images.unsplash.com/photo-1583391733958-6c78276477e3?auto=format&fit=crop&w=900&q=85"
+                    alt="Women's ethnic kurti fashion"
+                    onerror="this.src='https://placehold.co/700x900/f1e9df/713b45?text=Kurtis'">
+
+                <div class="collection-overlay">
+                    <span>02 / COLLECTION</span>
+                    <h3>Kurtis</h3>
+                    <p>Everyday sophistication →</p>
+                </div>
+
+            </div>
+
+
+            <div class="collection-card" onclick="selectCategory('Dresses')">
+
+                <img
+                    src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85"
+                    alt="Women's dresses"
+                    onerror="this.src='https://placehold.co/700x900/f1e9df/713b45?text=Dresses'">
+
+                <div class="collection-overlay">
+                    <span>03 / COLLECTION</span>
+                    <h3>Dresses</h3>
+                    <p>Style your moments →</p>
+                </div>
+
+            </div>
+
+
+            <div class="collection-card" onclick="selectCategory('Jewellery')">
+
+                <img
+                    src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85"
+                    alt="Elegant jewellery"
+                    onerror="this.src='https://placehold.co/700x900/f1e9df/713b45?text=Jewellery'">
+
+                <div class="collection-overlay">
+                    <span>04 / COLLECTION</span>
+                    <h3>Jewellery</h3>
+                    <p>The finishing touch →</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BRAND BANNER -->
+    <section class="brand-banner">
+
+        <div class="banner-content">
+
+            <p class="section-label">BEAUTY IN EVERY DETAIL</p>
+
+            <h2>
+                Not just fashion.<br>
+                <em>A feeling.</em>
+            </h2>
+
+            <p>
+                Celebrate your style with collections
+                inspired by the beauty of Indian fashion.
+            </p>
+
+            <a href="#products" class="light-btn">
+                DISCOVER MORE →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCTS -->
+    <section class="products-section" id="products">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-label">THE COLLECTION</p>
+                <h2>Discover Our Pieces</h2>
+            </div>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search collections..."
+                    aria-label="Search products">
+                <span>⌕</span>
+            </div>
+
+        </div>
+
+
+        <!-- FILTER BUTTONS -->
+        <div class="filter-container">
+
+            <button class="filter-btn active" onclick="filterProducts('All', this)">
+                All
+            </button>
+
+            <button class="filter-btn" onclick="filterProducts('Sarees', this)">
+                Sarees
+            </button>
+
+            <button class="filter-btn" onclick="filterProducts('Kurtis', this)">
+                Kurtis
+            </button>
+
+            <button class="filter-btn" onclick="filterProducts('Dresses', this)">
+                Dresses
+            </button>
+
+            <button class="filter-btn" onclick="filterProducts('Jewellery', this)">
+                Jewellery
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCT GRID -->
+        <div class="product-grid" id="productGrid"></div>
+
+        <p class="demo-note">
+            * Demonstration catalogue. Products, images and prices are illustrative.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT BANNER -->
+    <section class="quote-section">
+
+        <div class="quote-mark">“</div>
+
+        <h2>
+            Fashion fades.<br>
+            <em>Elegance remains.</em>
+        </h2>
+
+        <p>THE VANI WOMEN'S WORLD EXPERIENCE</p>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+
+        <div class="contact-content">
+
+            <p class="section-label">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+            <h2>Let's connect.</h2>
+
+            <p>
+                Have a question about our collections?
+                Get in touch with us.
+            </p>
+
+            <button class="primary-btn" onclick="contactDemo()">
+                CONTACT US <span>→</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <h2>VANI</h2>
+                <p>WOMEN'S WORLD</p>
+                <span>Timeless elegance. Beautiful you.</span>
+            </div>
+
+            <div class="footer-links">
+                <h4>EXPLORE</h4>
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#products">Shop</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>CONNECT</h4>
+                <a href="#contact">Contact</a>
+                <a href="#about">Our Story</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Vani Women's World. Demo website by Kryshnn Dev.</p>
+            <span>CRAFTED WITH CARE.</span>
+        </div>
+
+    </footer>
+
+
+    <!-- PRODUCT MODAL -->
+    <div class="modal" id="productModal">
+
+        <div class="modal-content">
+
+            <button class="modal-close" onclick="closeModal()">×</button>
+
+            <div class="modal-image">
+                <img id="modalImage" src="" alt="Product">
+            </div>
+
+            <div class="modal-details">
+
+                <p id="modalCategory" class="section-label"></p>
+
+                <h2 id="modalName"></h2>
+
+                <p id="modalPrice" class="modal-price"></p>
+
+                <p class="modal-description">
+                    A demonstration product from our sample collection.
+                    Contact the store to confirm availability and details.
+                </p>
+
+                <button class="primary-btn" onclick="contactDemo()">
+                    ENQUIRE NOW →
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="app.js"></script>
+
+</body>
+  </html>
